@@ -96,3 +96,5 @@ if __name__ == "__main__":
     stories = scrape_hacker_news(num_stories=10)
     display_stories(stories)
     save_to_csv(stories)
+
+# TODO: add option to filter stories by minimum score
